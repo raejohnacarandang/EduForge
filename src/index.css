@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #2563EB;
+  --color-primary-light: #3B82F6;
+  --color-bg-light: #EFF6FF;
+  --color-text-main: #0F172A;
+  --color-text-muted: #64748B;
+  --color-border: #E5E7EB;
+
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-text-main font-sans antialiased overflow-hidden;
+  }
+}
+
+.mobile-container {
+  @apply max-w-[430px] mx-auto min-h-screen bg-white relative flex flex-col border-x border-border shadow-2xl;
+}
+
+.safe-area-top {
+  @apply pt-12;
+}
+
+.safe-area-bottom {
+  @apply pb-24;
+}
+
+.card {
+  @apply bg-white border border-border rounded-2xl p-4 shadow-soft transition-all active:scale-[0.98];
+}
+
+.btn-primary {
+  @apply bg-primary text-white font-semibold py-3 px-6 rounded-xl transition-all active:scale-95 flex items-center justify-center gap-2;
+}
+
+.btn-secondary {
+  @apply border border-primary text-primary font-semibold py-3 px-6 rounded-xl transition-all active:scale-95 flex items-center justify-center gap-2;
+}
+
+.input-field {
+  @apply w-full bg-bg-light border border-transparent focus:border-primary focus:bg-white outline-none rounded-xl px-4 py-3 transition-all placeholder:text-text-muted;
+}
